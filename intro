@@ -1,0 +1,31 @@
+pip : Package manager of python 
+software registry 
+
+command : pip install package_name(module)
+
+
+REPL : 
+R : Read 
+E : Evalute 
+P : Print 
+L : Loop 
+
+
+IDLE : Integrated Development Envirounment (Editor)
+
+npm : node package manager 
+
+################################## 
+
+Python Comments : 
+single line comment :  
+#
+
+multiline comment : 
+"""   """
+'''   ''' 
+
+------------------------------------------ 
+
+
+

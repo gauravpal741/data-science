@@ -1,0 +1,8 @@
+# print(10+20)
+# print("hello"+"hi")
+# print("hello"+10)
+# print(True+1) 
+# print(False+1) 
+# print(False+True) 
+# print(False+"Hello") 
+# print(""+True) 
