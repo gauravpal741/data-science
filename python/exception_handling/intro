@@ -1,0 +1,11 @@
+Exception : Error 
+
+1. Compile Time Error : syntax error 
+2. Run Time Error : it occur on runtime 
+Handle : 
+
+block : 
+try / except 
+
+try : posiblity 
+except : handle 
