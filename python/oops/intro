@@ -1,0 +1,22 @@
+OOPs allows us to combine data (variables) and functionality (methods) into a single unit called an Object.
+
+=> OOP is methodology which organized our code into class and object . 
+
+=> Difference between POP / OOP
+
+Features :  
+1. class 
+2. object 
+3. Data Encapsulation 
+4. Inheritence 
+5. Data Abstration 
+6. Polymorphism  
+
+(constructor , self, static, decorator, Name Mangling, Super,...)
+
+
+
+
+class Student:
+    data (variable)
+    function (method)
