@@ -14,9 +14,22 @@ Features :
 
 (constructor , self, static, decorator, Name Mangling, Super,...)
 
+class :  class is a blueprint/template of an object 
+=> class is a collection of multiple objects 
+=> class is a collection of data member(variable) and member function(method) 
 
-
+class Student:
+    attributes / properties 
+    method (behaviour) 
 
 class Student:
     data (variable)
     function (method)
+
+Object : refrence variable 
+is used for to access the member of class 
+
+---------------------- 
+Constructor : is a special type of function which automatically called whenever the first object of class are created ... 
+=> is used for to intialize the member of a class   
+__init__() 
